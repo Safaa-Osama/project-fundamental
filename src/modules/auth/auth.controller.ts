@@ -12,14 +12,4 @@ authRouter.get("/",(req,res)=>{
 successResponse({res,message:"Auth Page"})
 })
 
-authRouter.post("/sign-up",validation(AV.signUpSchema), AS.signUp);
-authRouter.post("/gmail", AS.signUpWithGmail);
-authRouter.post("/sign-in",  validation(AV.LoginSchema), AS.signIn);
-
-authRouter.patch("/confirm-email",  validation(AV.confirmSchema),  AS.confirmEmail)
-authRouter.patch("/resend-email",  validation(AV.emailSchema),  AS.resendOtp)
-
-
-
-
 export default authRouter

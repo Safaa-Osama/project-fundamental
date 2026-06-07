@@ -1,4 +1,4 @@
-import { MulterEnum, StoreEnum } from './../enum/multerEnum';
+import { MulterEnum, StoreEnum } from '../enum/multerEnum';
 import { Request } from "express";
 import multer, { FileFilterCallback } from "multer";
 import { tmpdir } from 'os';
